@@ -1,0 +1,139 @@
+.fejlec {
+    background-color: black;
+    padding: 20px;
+    text-align: center;
+}
+
+.fejlec span {
+    color: white;
+    font-size: 25px;
+    margin: 20px;
+    display: inline-block;
+}
+
+.fejlec span:hover {
+    color: orange;
+    text-decoration: underline;
+    cursor: pointer;
+}
+
+.főcím {
+    background-color: gold;
+    color: black;
+    font-size: 55px;
+    text-align: center;
+    padding: 25px;
+    margin: 0px;
+}
+
+
+.Ronaldo_kép1 {
+    width: 400px;
+    display: block;
+    margin: 30px auto;
+}
+
+
+.bemutatas,
+.karrier {
+    margin: 30px;
+    border: 2px solid black;
+    background-color: lightblue;
+}
+
+.Ronaldo_élete,
+.Ronaldo_football_karrierje {
+    background-color: gold;
+    color: black;
+    font-size: 30px;
+    text-align: center;
+    padding: 15px;
+    margin: 0px;
+}
+
+.élete,
+.karrierje {
+    font-size: 21px;
+    text-align: justify;
+    padding: 20px;
+    margin: 0px;
+}
+
+
+.tablazatok {
+    display: flex;
+    align-items: flex-start;
+    gap: 30px;
+    margin: 40px 30px;
+}
+
+.csapatjai,
+.dijak {
+    width: 50%;
+    border: 2px solid black;
+    padding: 15px;
+    background-color: white;
+}
+
+.csapatjai h2,
+.dijak h2 {
+    background-color: gold;
+    color: black;
+    text-align: center;
+    font-size: 25px;
+    padding: 15px;
+    margin: 0px 0px 15px 0px;
+}
+
+.csapatjai table,
+.dijak table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.csapatjai td,
+.dijak td {
+    border: 1px solid black;
+    padding: 12px;
+    text-align: center;
+    font-size: 17px;
+}
+
+
+.cím_csapatjai {
+    background-color: black;
+    color: white;
+}
+
+.Sporting {
+    background-color: lightgreen;
+}
+
+.United {
+    background-color: orange;
+}
+
+.Válogatott {
+    background-color: green;
+}
+
+.Juventus {
+    background-color: gray;
+}
+
+.Al-Nassr {
+    background-color: yellow;
+}
+
+.also {
+    background-color: black;
+    text-align: center;
+    padding: 20px;
+}
+
+.teteje-gomb {
+    background-color: gold;
+    color: black;
+    font-size: 20px;
+    padding: 12px 30px;
+}
