@@ -1,88 +1,108 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    margin: 0px;
+}
+
 .fejlec {
-    background-color: black;
-    padding: 20px;
+    background-color: #1a1a1a;
+    padding: 15px;
     text-align: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    border-radius: 8px;
 }
 
-.fejlec span {
+.fejlec a {
     color: white;
-    font-size: 25px;
-    margin: 20px;
-    display: inline-block;
+    text-decoration: none;
+    padding: 10px 15px;
+    font-weight: bold;
+    border-radius: 5px;
+    font-size: 22px;
+    margin: 0px 20px;
+    transition: 0.3s;
 }
 
-.fejlec span:hover {
-    color: orange;
+.fejlec a:hover {
+    background-color: white;
+    color: gold;
     text-decoration: underline;
-    cursor: pointer;
 }
 
 .főcím {
     background-color: gold;
-    color: black;
-    font-size: 55px;
+    color: #1a1a1a;
+    font-size: 50px;
     text-align: center;
     padding: 25px;
     margin: 0px;
+    letter-spacing: 3px;
 }
-
 
 .Ronaldo_kép1 {
     width: 400px;
     display: block;
     margin: 30px auto;
+    border: 4px solid gold;
+    border-radius: 15px;
 }
-
 
 .bemutatas,
 .karrier {
-    margin: 30px;
-    border: 2px solid black;
-    background-color: lightblue;
+    width: 80%;
+    margin: 30px auto;
+    border: 2px solid #333333;
+    background-color: #e6f2ff;
+    border-radius: 12px;
+    overflow: hidden;
 }
 
 .Ronaldo_élete,
 .Ronaldo_football_karrierje {
     background-color: gold;
-    color: black;
-    font-size: 30px;
+    color: #1a1a1a;
+    font-size: 28px;
     text-align: center;
     padding: 15px;
     margin: 0px;
+    border-bottom: 2px solid #333333;
 }
 
-.élete,
-.karrierje {
-    font-size: 21px;
+.szoveg {
+    font-size: 19px;
     text-align: justify;
-    padding: 20px;
-    margin: 0px;
+    padding: 20px 30px;
+    line-height: 1.6;
 }
-
 
 .tablazatok {
     display: flex;
     align-items: flex-start;
     gap: 30px;
-    margin: 40px 30px;
+    width: 80%;
+    margin: 40px auto;
 }
 
 .csapatjai,
 .dijak {
     width: 50%;
-    border: 2px solid black;
+    border: 2px solid #333333;
     padding: 15px;
     background-color: white;
+    border-radius: 12px;
 }
 
 .csapatjai h2,
 .dijak h2 {
     background-color: gold;
-    color: black;
+    color: #1a1a1a;
     text-align: center;
-    font-size: 25px;
+    font-size: 24px;
     padding: 15px;
     margin: 0px 0px 15px 0px;
+    border-radius: 8px;
 }
 
 .csapatjai table,
@@ -91,17 +111,18 @@
     border-collapse: collapse;
 }
 
+.csapatjai th,
+.dijak th,
 .csapatjai td,
 .dijak td {
-    border: 1px solid black;
+    border: 1px solid #333333;
     padding: 12px;
     text-align: center;
     font-size: 17px;
 }
 
-
 .cím_csapatjai {
-    background-color: black;
+    background-color: #1a1a1a;
     color: white;
 }
 
@@ -114,7 +135,11 @@
 }
 
 .Válogatott {
-    background-color: green;
+    background-color: #c3e6cb;
+}
+
+.Real {
+    background-color: #f8f9fa;
 }
 
 .Juventus {
@@ -126,14 +151,22 @@
 }
 
 .also {
-    background-color: black;
+    background-color: #1a1a1a;
     text-align: center;
-    padding: 20px;
+    padding: 25px;
 }
 
 .teteje-gomb {
     background-color: gold;
-    color: black;
-    font-size: 20px;
+    color: #1a1a1a;
+    font-size: 18px;
+    font-weight: bold;
+    text-decoration: none;
     padding: 12px 30px;
+    border-radius: 8px;
+}
+
+.teteje-gomb:hover {
+    background-color: white;
+    color: black;
 }
